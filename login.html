@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sparkle Crackers | Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="fireworks-background">
+        <span class="spark spark1"></span>
+        <span class="spark spark2"></span>
+        <span class="spark spark3"></span>
+        <span class="spark spark4"></span>
+        <span class="spark spark5"></span>
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            🎆 <span>Sparkle Crackers</span>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="myorder.html">
+                My Orders
+            </a>
+
+            <a href="login.html" class="active">
+                Login
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Login Page -->
+    <main class="auth-page">
+
+        <div class="auth-container">
+
+            <!-- Left Side -->
+            <div class="auth-info">
+
+                <div class="auth-icon">
+                    🎆
+                </div>
+
+                <h1>
+                    Welcome Back!
+                </h1>
+
+                <p>
+                    Login to your Sparkle Crackers account
+                    and continue your shopping journey.
+                </p>
+
+                <div class="auth-features">
+
+                    <div>
+                        🛒 Easy Shopping
+                    </div>
+
+                    <div>
+                        📦 Track Your Orders
+                    </div>
+
+                    <div>
+                        💖 Save Your Favourite Products
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Login Form -->
+            <div class="auth-form-container">
+
+                <div class="form-heading">
+
+                    <h2>
+                        Login
+                    </h2>
+
+                    <p>
+                        Enter your account details
+                    </p>
+
+                </div>
+
+
+                <form id="loginForm">
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="loginEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="loginPassword">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword(
+                                    'loginPassword',
+                                    this
+                                )">
+
+                                👁️
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Remember Me -->
+                    <div class="form-options">
+
+                        <label class="remember-me">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                            >
+
+                            <span>
+                                Remember me
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Error / Success Message -->
+                    <div
+                        id="loginMessage"
+                        class="form-message">
+                    </div>
+
+
+                    <!-- Login Button -->
+                    <button
+                        type="submit"
+                        class="auth-btn">
+
+                        🔐 Login
+
+                    </button>
+
+
+                </form>
+
+
+                <!-- Register -->
+                <div class="auth-switch">
+
+                    <p>
+                        Don't have an account?
+                    </p>
+
+                    <a href="register.html">
+                        Create an Account
+                    </a>
+
+                </div>
+
+
+                <!-- Back -->
+                <a
+                    href="index.html"
+                    class="back-home">
+
+                    ← Back to Home
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Sparkle Crackers.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

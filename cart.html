@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sparkle Crackers | Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="fireworks-background">
+        <span class="spark spark1"></span>
+        <span class="spark spark2"></span>
+        <span class="spark spark3"></span>
+        <span class="spark spark4"></span>
+        <span class="spark spark5"></span>
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            🎆 <span>Sparkle Crackers</span>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="myorder.html">
+                My Orders
+            </a>
+
+            <a href="login.html" id="loginLink">
+                Login
+            </a>
+
+            <a href="cart.html" class="cart-link active">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="cart-page">
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <p class="welcome-text">
+                🛒 Your Shopping Cart
+            </p>
+
+            <h1>Cart</h1>
+
+            <p>
+                Review your selected products before placing your order.
+            </p>
+
+        </section>
+
+
+        <!-- Cart Content -->
+        <section class="cart-layout">
+
+
+            <!-- Cart Items -->
+            <div class="cart-items-container">
+
+                <div class="cart-header">
+
+                    <h2>
+                        Your Items
+                    </h2>
+
+                    <button
+                        class="clear-cart-btn"
+                        onclick="clearCart()">
+
+                        🗑️ Clear Cart
+
+                    </button>
+
+                </div>
+
+
+                <!-- JavaScript will display cart items here -->
+                <div id="cartItems">
+
+                    <div class="empty-cart">
+
+                        <div class="empty-cart-icon">
+                            🛒
+                        </div>
+
+                        <h3>
+                            Your cart is empty
+                        </h3>
+
+                        <p>
+                            Add some crackers to your cart
+                            to continue shopping.
+                        </p>
+
+                        <a
+                            href="products.html"
+                            class="btn primary-btn">
+
+                            🛍️ Browse Products
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Order Summary -->
+            <aside class="order-summary">
+
+                <h2>
+                    Order Summary
+                </h2>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Items
+                    </span>
+
+                    <span id="summaryItems">
+                        0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Subtotal
+                    </span>
+
+                    <span>
+                        ₹<span id="subtotal">0</span>
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Delivery
+                    </span>
+
+                    <span>
+                        ₹<span id="deliveryCharge">0</span>
+                    </span>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <span>
+                        ₹<span id="grandTotal">0</span>
+                    </span>
+
+                </div>
+
+
+                <!-- Login Message -->
+                <div
+                    id="loginMessage"
+                    class="login-message">
+
+                    🔐 Please login before placing your order.
+
+                </div>
+
+
+                <!-- Place Order -->
+                <button
+                    id="placeOrderBtn"
+                    class="checkout-btn"
+                    onclick="placeOrder()">
+
+                    📦 Place Order
+
+                </button>
+
+
+                <a
+                    href="products.html"
+                    class="continue-shopping">
+
+                    ← Continue Shopping
+
+                </a>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h3>
+                    🎆 Sparkle Crackers
+                </h3>
+
+                <p>
+                    Bringing sparkle and happiness
+                    to every celebration.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Shopping
+                </h4>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+                <a href="myorder.html">
+                    My Orders
+                </a>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+                <a href="register.html">
+                    Register
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Sparkle Crackers.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

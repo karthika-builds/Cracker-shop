@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sparkle Crackers | My Orders</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="fireworks-background">
+        <span class="spark spark1"></span>
+        <span class="spark spark2"></span>
+        <span class="spark spark3"></span>
+        <span class="spark spark4"></span>
+        <span class="spark spark5"></span>
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            🎆 <span>Sparkle Crackers</span>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="myorder.html" class="active">
+                My Orders
+            </a>
+
+            <a href="login.html" id="loginLink">
+                Login
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="orders-page">
+
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <p class="welcome-text">
+                📦 Your Shopping History
+            </p>
+
+            <h1>
+                My Orders
+            </h1>
+
+            <p>
+                View your previous orders and order details.
+            </p>
+
+        </section>
+
+
+        <!-- Logged User -->
+        <section
+            id="orderUser"
+            class="order-user">
+
+            <!-- JavaScript will display user information -->
+
+        </section>
+
+
+        <!-- Orders Container -->
+        <section class="orders-container">
+
+            <div class="orders-heading">
+
+                <div>
+
+                    <h2>
+                        Order History
+                    </h2>
+
+                    <p>
+                        Your recent purchases
+                    </p>
+
+                </div>
+
+                <span
+                    id="orderCount"
+                    class="order-count">
+
+                    0 Orders
+
+                </span>
+
+            </div>
+
+
+            <!-- Orders will be displayed here -->
+            <div id="ordersList">
+
+                <div class="empty-orders">
+
+                    <div class="empty-orders-icon">
+                        📦
+                    </div>
+
+                    <h2>
+                        No Orders Yet
+                    </h2>
+
+                    <p>
+                        You haven't placed any orders yet.
+                        Start shopping and your orders will
+                        appear here.
+                    </p>
+
+                    <a
+                        href="products.html"
+                        class="btn primary-btn">
+
+                        🛍️ Start Shopping
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Order Information -->
+        <section class="order-info-section">
+
+            <div class="order-info-card">
+
+                <div class="order-info-icon">
+                    🚚
+                </div>
+
+                <div>
+
+                    <h3>
+                        Order Status
+                    </h3>
+
+                    <p>
+                        Your newly placed orders will initially
+                        show as <strong>Confirmed</strong>.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-info-card">
+
+                <div class="order-info-icon">
+                    📞
+                </div>
+
+                <div>
+
+                    <h3>
+                        Need Help?
+                    </h3>
+
+                    <p>
+                        Contact us if you have any questions
+                        about your order.
+                    </p>
+
+                    <a href="contact.html">
+                        Contact Us →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-info-card">
+
+                <div class="order-info-icon">
+                    🛒
+                </div>
+
+                <div>
+
+                    <h3>
+                        Continue Shopping
+                    </h3>
+
+                    <p>
+                        Explore our collection and find
+                        more products.
+                    </p>
+
+                    <a href="products.html">
+                        Shop Now →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h3>
+                    🎆 Sparkle Crackers
+                </h3>
+
+                <p>
+                    Bringing sparkle and happiness
+                    to every celebration.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Account
+                </h4>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+                <a href="register.html">
+                    Register
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+                <a href="myorder.html">
+                    My Orders
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Sparkle Crackers.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

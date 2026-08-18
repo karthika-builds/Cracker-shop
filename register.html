@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sparkle Crackers | Register</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="fireworks-background">
+        <span class="spark spark1"></span>
+        <span class="spark spark2"></span>
+        <span class="spark spark3"></span>
+        <span class="spark spark4"></span>
+        <span class="spark spark5"></span>
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            🎆 <span>Sparkle Crackers</span>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="myorder.html">
+                My Orders
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Register Page -->
+    <main class="auth-page">
+
+        <div class="auth-container register-container">
+
+
+            <!-- Left Information -->
+            <div class="auth-info">
+
+                <div class="auth-icon">
+                    ✨
+                </div>
+
+                <h1>
+                    Join Sparkle Crackers
+                </h1>
+
+                <p>
+                    Create your account and enjoy a simple
+                    and convenient cracker shopping experience.
+                </p>
+
+
+                <div class="auth-features">
+
+                    <div>
+                        🛒 Easy Shopping
+                    </div>
+
+                    <div>
+                        📦 Manage Your Orders
+                    </div>
+
+                    <div>
+                        🔐 Secure Login
+                    </div>
+
+                    <div>
+                        🎆 Explore Our Collection
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Register Form -->
+            <div class="auth-form-container">
+
+                <div class="form-heading">
+
+                    <h2>
+                        Create Account
+                    </h2>
+
+                    <p>
+                        Fill in your details to register
+                    </p>
+
+                </div>
+
+
+                <form id="registerForm">
+
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+
+                        <label for="registerName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="registerName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="3"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="registerEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="form-group">
+
+                        <label for="registerPhone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="registerPhone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            required
+                        >
+
+                        <small>
+                            Enter a valid 10-digit phone number.
+                        </small>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="registerPassword">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                name="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword(
+                                    'registerPassword',
+                                    this
+                                )">
+
+                                👁️
+
+                            </button>
+
+                        </div>
+
+                        <small>
+                            Password must contain at least 6 characters.
+                        </small>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword(
+                                    'confirmPassword',
+                                    this
+                                )">
+
+                                👁️
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Terms -->
+                    <div class="terms-group">
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                required
+                            >
+
+                            <span>
+                                I agree to the
+                                <a href="#">
+                                    Terms & Conditions
+                                </a>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div
+                        id="registerMessage"
+                        class="form-message">
+                    </div>
+
+
+                    <!-- Register Button -->
+                    <button
+                        type="submit"
+                        class="auth-btn">
+
+                        ✨ Create Account
+
+                    </button>
+
+                </form>
+
+
+                <!-- Login Link -->
+                <div class="auth-switch">
+
+                    <p>
+                        Already have an account?
+                    </p>
+
+                    <a href="login.html">
+                        Login Here
+                    </a>
+
+                </div>
+
+
+                <!-- Back Home -->
+                <a
+                    href="index.html"
+                    class="back-home">
+
+                    ← Back to Home
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Sparkle Crackers.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

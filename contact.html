@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sparkle Crackers | Contact Us</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="fireworks-background">
+        <span class="spark spark1"></span>
+        <span class="spark spark2"></span>
+        <span class="spark spark3"></span>
+        <span class="spark spark4"></span>
+        <span class="spark spark5"></span>
+    </div>
+
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            🎆 <span>Sparkle Crackers</span>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html" class="active">
+                Contact
+            </a>
+
+            <a href="myorder.html">
+                My Orders
+            </a>
+
+            <a href="login.html" id="loginLink">
+                Login
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="contact-page">
+
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <p class="welcome-text">
+                💬 We'd Love To Hear From You
+            </p>
+
+            <h1>
+                Contact Us
+            </h1>
+
+            <p>
+                Have a question? Send us a message and
+                we'll be happy to help.
+            </p>
+
+        </section>
+
+
+        <!-- Contact Information -->
+        <section class="contact-info-container">
+
+
+            <div class="contact-info-card">
+
+                <div class="contact-icon">
+                    📍
+                </div>
+
+                <h3>
+                    Visit Us
+                </h3>
+
+                <p>
+                    Sparkle Crackers
+                </p>
+
+                <p>
+                    Sivakasi, Tamil Nadu
+                </p>
+
+            </div>
+
+
+            <div class="contact-info-card">
+
+                <div class="contact-icon">
+                    📞
+                </div>
+
+                <h3>
+                    Call Us
+                </h3>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+                <p>
+                    Mon - Sat: 9 AM - 6 PM
+                </p>
+
+            </div>
+
+
+            <div class="contact-info-card">
+
+                <div class="contact-icon">
+                    📧
+                </div>
+
+                <h3>
+                    Email Us
+                </h3>
+
+                <p>
+                    sparklecrackers@example.com
+                </p>
+
+                <p>
+                    We reply within 24 hours.
+                </p>
+
+            </div>
+
+
+            <div class="contact-info-card">
+
+                <div class="contact-icon">
+                    🕐
+                </div>
+
+                <h3>
+                    Business Hours
+                </h3>
+
+                <p>
+                    Monday - Saturday
+                </p>
+
+                <p>
+                    9:00 AM - 6:00 PM
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Form + Location -->
+        <section class="contact-main">
+
+
+            <!-- Contact Form -->
+            <div class="contact-form-card">
+
+                <div class="form-heading">
+
+                    <h2>
+                        Send Us a Message
+                    </h2>
+
+                    <p>
+                        Fill out the form below and
+                        we'll get back to you.
+                    </p>
+
+                </div>
+
+
+                <form id="contactForm">
+
+
+                    <!-- Name -->
+                    <div class="form-group">
+
+                        <label for="contactName">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="contactEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="form-group">
+
+                        <label for="contactPhone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="contactPhone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                        >
+
+                    </div>
+
+
+                    <!-- Subject -->
+                    <div class="form-group">
+
+                        <label for="contactSubject">
+                            Subject
+                        </label>
+
+                        <select
+                            id="contactSubject"
+                            name="subject"
+                            required>
+
+                            <option value="">
+                                Select a subject
+                            </option>
+
+                            <option value="product">
+                                Product Enquiry
+                            </option>
+
+                            <option value="order">
+                                Order Related
+                            </option>
+
+                            <option value="delivery">
+                                Delivery Question
+                            </option>
+
+                            <option value="feedback">
+                                Feedback
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div class="form-group">
+
+                        <label for="contactMessage">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message..."
+                            minlength="10"
+                            required>
+                        </textarea>
+
+                    </div>
+
+
+                    <!-- Status Message -->
+                    <div
+                        id="contactStatus"
+                        class="form-message">
+                    </div>
+
+
+                    <!-- Submit -->
+                    <button
+                        type="submit"
+                        class="auth-btn">
+
+                        📩 Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Location -->
+            <div class="location-card">
+
+                <div class="location-header">
+
+                    <span>
+                        📍
+                    </span>
+
+                    <div>
+
+                        <h2>
+                            Find Us
+                        </h2>
+
+                        <p>
+                            Sivakasi, Tamil Nadu
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Map Placeholder -->
+                <div class="map-placeholder">
+
+                    <div class="map-content">
+
+                        <div class="map-icon">
+                            📍
+                        </div>
+
+                        <h3>
+                            Sparkle Crackers
+                        </h3>
+
+                        <p>
+                            Sivakasi, Tamil Nadu
+                        </p>
+
+                        <a
+                            href="https://www.google.com/maps/search/?api=1&query=Sivakasi,Tamil Nadu"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="map-btn">
+
+                            🗺️ Open in Google Maps
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Tips -->
+                <div class="contact-tips">
+
+                    <h3>
+                        💡 Need Help?
+                    </h3>
+
+                    <p>
+                        For order-related questions,
+                        please keep your order details
+                        ready when contacting us.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="faq-section">
+
+            <div class="section-heading">
+
+                <p>
+                    Frequently Asked Questions
+                </p>
+
+                <h2>
+                    Quick Answers
+                </h2>
+
+            </div>
+
+
+            <div class="faq-container">
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        How can I place an order?
+                    </summary>
+
+                    <p>
+                        Browse our Products page, add your
+                        favourite products to the cart and
+                        click Place Order after logging in.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        Can I change the quantity?
+                    </summary>
+
+                    <p>
+                        Yes. You can increase or decrease
+                        the quantity directly from your cart.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        Where can I see my orders?
+                    </summary>
+
+                    <p>
+                        After placing an order, visit the
+                        My Orders page to view your order history.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        Do I need an account to order?
+                    </summary>
+
+                    <p>
+                        Yes. You need to register and login
+                        before placing an order.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h3>
+                    🎆 Sparkle Crackers
+                </h3>
+
+                <p>
+                    Bringing sparkle and happiness
+                    to every celebration.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Account
+                </h4>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+                <a href="register.html">
+                    Register
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+                <a href="myorder.html">
+                    My Orders
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Sparkle Crackers.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
