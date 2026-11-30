@@ -64,7 +64,3 @@ Visit the live website: https://yogamaridurai-source.github.io/Cracker-shop
 
 The main objective of this project is to develop an interactive online shopping website and gain practical experience in frontend web development, JavaScript functionality, and browser-based data storage.
 
-## 👩‍💻 Developed By
-
-**Karthika**
-
