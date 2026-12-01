@@ -2,6 +2,11 @@
 
 Sparkle Crackers is a responsive online cracker shopping website developed using HTML, CSS, and JavaScript. It provides a simple and user-friendly shopping experience where users can explore cracker products, add items to their cart, and manage their orders.
 
+![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-green?style=for-the-badge&logo=github)
+
 ## ✨ Features
 
 - **Home Page** – Attractive homepage with navigation.
