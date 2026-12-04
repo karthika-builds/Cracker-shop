@@ -28,26 +28,7 @@ Sparkle Crackers is a responsive online cracker shopping website developed using
 - JavaScript – Functionality and interactivity
 - LocalStorage – Store user, cart, and order information in the browser
 
-  ## 📸 Project Screenshots
-
-### Home Page
-![Home Page](screenshots/Home.png)
-
-### Products Page
-![Products Page](screenshots/Products.png)
-
-### Shopping Cart
-![Shopping Cart](screenshots/Cart.png)
-
-### Login Page
-![Login Page](screenshots/Login.png)
-
-### Register Page
-![Register Page](screenshots/Register.png)
-
-### My Orders
-![My Orders](screenshots/myorders.png)
-
+ 
 ## 📁 Project Structure
 
 ```text
@@ -89,3 +70,22 @@ Visit the live website: https://yogamaridurai-source.github.io/Cracker-shop
 
 The main objective of this project is to develop an interactive online shopping website and gain practical experience in frontend web development, JavaScript functionality, and browser-based data storage.
 
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/Home.png)
+
+### Products Page
+![Products Page](screenshots/Products.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/Cart.png)
+
+### Login Page
+![Login Page](screenshots/Login.png)
+
+### Register Page
+![Register Page](screenshots/Register.png)
+
+### My Orders
+![My Orders](screenshots/myorders.png)
