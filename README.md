@@ -64,7 +64,7 @@ Cracker-shop/
 
 ## 🌐 Live Demo
 
-Visit the live website: https://yogamaridurai-source.github.io/Cracker-shop
+Visit the live website: https://karthika-builds.github.io/Cracker-shop/
 
 ## 🎯 Project Objective
 
